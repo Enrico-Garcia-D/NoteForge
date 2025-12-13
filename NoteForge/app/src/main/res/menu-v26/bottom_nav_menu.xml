@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- STUDENT / TEACHER -->
+    <item
+        android:id="@+id/nav_library"
+        android:icon="@drawable/ic_library"
+        android:title="Library"
+        android:iconTint="#1E65B0"
+        android:visible="false" />
+
+    <item
+        android:id="@+id/nav_upload"
+        android:icon="@drawable/ic_upload"
+        android:title="Upload"
+        android:iconTint="#1E65B0"
+        android:visible="false" />
+
+    <item
+        android:id="@+id/nav_notifications"
+        android:icon="@drawable/ic_notification"
+        android:title="Notifications"
+        android:iconTint="#1E65B0"
+        android:visible="false" />
+
+    <!-- ADMIN ONLY -->
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Dashboard"
+        android:iconTint="#1E65B0"
+        android:visible="false" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_profile"
+        android:title="Profile"
+        android:iconTint="#1E65B0"
+        android:visible="false" />
+</menu>

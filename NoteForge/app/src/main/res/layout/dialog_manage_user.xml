@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:paddingLeft="50dp"
+    android:paddingRight="50dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="20dp"
+    android:backgroundTint="@null"
+    android:background="@drawable/bg_dialog"
+    android:layout_gravity="center">
+
+    <TextView
+        android:id="@+id/tvDialogTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Manage User"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="25dp"/>
+
+    <TextView
+        android:id="@+id/tvViewUploads"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Uploads"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:padding="10dp"
+        android:background="#3A9D57"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_margin="20dp"
+        android:background="#CCCCCC"
+        android:layout_marginVertical="5dp"/>
+
+    <TextView
+        android:id="@+id/tvDeleteUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Delete User"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        android:padding="10dp"
+        android:background="#b0353e"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        />
+
+</LinearLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365649835191",
+    "project_id": "learningresourcesharing",
+    "storage_bucket": "learningresourcesharing.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365649835191:android:0209833a1919f749dcc932",
+        "android_client_info": {
+          "package_name": "com.example.learningresourceactivity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTNfxhsdwAviXvZOKSEzQBJU1fn4zDRVM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

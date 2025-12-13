@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/default_bg_color">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvNotifTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resource Sharing Upload"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:gravity="start"
+            android:layout_marginBottom="64dp"/>
+
+        <!-- File Title Input -->
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Enter file title"
+            android:padding="12dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/teal_700"
+            android:background="@drawable/rounded_corners"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Description Input -->
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter description"
+            android:padding="12dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/teal_700"
+            android:background="@drawable/rounded_corners"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Subject / Course Input -->
+        <EditText
+            android:id="@+id/etSubject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter subject or course"
+            android:padding="12dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/teal_700"
+            android:background="@drawable/rounded_corners"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Select File Button -->
+        <Button
+            android:id="@+id/btnSelectFile"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Select File"
+            android:background="@drawable/button_corners_rounded"
+            app:backgroundTint="@null"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Display Selected File Name -->
+        <TextView
+            android:id="@+id/tvFileName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No file selected"
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:gravity="center"
+            android:padding="8dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Upload File Button -->
+        <Button
+            android:id="@+id/btnUploadFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload File"
+            android:background="@drawable/btn_bg_2"
+            app:backgroundTint="@null"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Progress Indicator -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="24dp"
+            android:layout_marginTop="16dp"
+            android:progress="0"
+            android:max="100"
+            android:visibility="gone"
+            android:progressTint="@color/teal_700"
+            android:backgroundTint="#d3d3d3"/>
+
+        <TextView
+            android:id="@+id/tvProgressPercent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0%"
+            android:textSize="20sp"
+            android:layout_marginTop="40dp"
+            android:textColor="#555555"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+</ScrollView>
